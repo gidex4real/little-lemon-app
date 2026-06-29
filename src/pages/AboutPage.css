@@ -1,0 +1,45 @@
+/* Hero */
+.about-hero { background: #495E57; color: #EDEFEE; }
+.about-hero__inner { max-width: 1100px; margin: 0 auto; padding: 5rem 2rem 4rem; }
+.about-hero__eyebrow { font-size: 0.85rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: #F4CE14; margin: 0 0 0.5rem; }
+.about-hero__title { font-family: "Markazi Text", serif; font-size: 5rem; font-weight: 500; color: #F4CE14; line-height: 1; margin: 0 0 0.75rem; }
+.about-hero__sub { font-size: 1.25rem; color: #EDEFEE; margin: 0; opacity: 0.9; }
+
+/* Values */
+.values { background: #EDEFEE; }
+.values__inner { max-width: 1100px; margin: 0 auto; padding: 4rem 2rem; }
+.values__title { font-family: "Markazi Text", serif; font-size: 2.6rem; font-weight: 500; color: #333; margin: 0 0 2rem; }
+.values__grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.25rem; }
+.values__card { background: #fff; border-radius: 1rem; padding: 1.5rem 1.25rem; display: flex; flex-direction: column; gap: 0.5rem; }
+.values__icon { font-size: 2rem; line-height: 1; }
+.values__card-title { font-size: 1rem; font-weight: 700; color: #333; margin: 0; }
+.values__card-desc { font-size: 0.88rem; color: #555; line-height: 1.55; margin: 0; }
+
+/* Team */
+.team { background: #fff; }
+.team__inner { max-width: 1100px; margin: 0 auto; padding: 4rem 2rem; }
+.team__title { font-family: "Markazi Text", serif; font-size: 2.6rem; font-weight: 500; color: #333; margin: 0 0 2rem; }
+.team__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+.team__card { background: #EDEFEE; border-radius: 1rem; padding: 2rem 1.5rem; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 0.4rem; }
+.team__avatar { width: 72px; height: 72px; border-radius: 50%; background: #495E57; color: #F4CE14; display: flex; align-items: center; justify-content: center; font-size: 1.4rem; font-weight: 700; margin-bottom: 0.5rem; }
+.team__name { font-size: 1.1rem; font-weight: 700; color: #333; margin: 0; }
+.team__role { font-size: 0.85rem; font-weight: 500; color: #495E57; margin: 0; text-transform: uppercase; letter-spacing: 0.06em; }
+.team__bio { font-size: 0.88rem; color: #555; line-height: 1.55; margin: 0.25rem 0 0; }
+
+/* CTA */
+.about-cta { background: #F4CE14; }
+.about-cta__inner { max-width: 1100px; margin: 0 auto; padding: 4rem 2rem; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 1rem; }
+.about-cta__inner h2 { font-family: "Markazi Text", serif; font-size: 2.8rem; font-weight: 500; color: #333; margin: 0; }
+.about-cta__inner p { font-size: 1.05rem; color: #444; margin: 0; }
+.about-cta__btn { display: inline-block; background: #495E57; color: #fff; font-weight: 700; font-size: 1rem; padding: 0.75rem 1.75rem; border-radius: 1rem; text-decoration: none; margin-top: 0.5rem; transition: background 0.2s; }
+.about-cta__btn:hover { background: #3a4d48; }
+
+@media (max-width: 900px) {
+  .values__grid { grid-template-columns: repeat(2, 1fr); }
+  .team__grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 600px) {
+  .about-hero__title { font-size: 3.5rem; }
+  .values__grid { grid-template-columns: 1fr; }
+  .team__grid { grid-template-columns: 1fr; }
+}

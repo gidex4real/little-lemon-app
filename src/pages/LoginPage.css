@@ -1,0 +1,26 @@
+.login-page { background: #EDEFEE; min-height: calc(100vh - 72px); display: flex; align-items: center; justify-content: center; padding: 2rem; }
+.login-card { background: #fff; border-radius: 1.25rem; padding: 2.5rem 2rem; max-width: 420px; width: 100%; box-shadow: 0 4px 20px rgba(0,0,0,0.08); display: flex; flex-direction: column; align-items: center; gap: 0.75rem; }
+.login-logo { font-size: 3rem; line-height: 1; }
+.login-success-icon { font-size: 3rem; line-height: 1; }
+.login-card__title { font-family: "Markazi Text", serif; font-size: 2.2rem; font-weight: 500; color: #333; margin: 0; }
+.login-card__sub { font-size: 0.95rem; color: #666; margin: 0; text-align: center; }
+
+/* Toggle */
+.login-toggle { display: flex; background: #EDEFEE; border-radius: 2rem; padding: 3px; gap: 3px; width: 100%; margin: 0.25rem 0; }
+.login-toggle__btn { flex: 1; padding: 0.5rem; border: none; border-radius: 2rem; font-size: 0.9rem; font-weight: 600; font-family: inherit; color: #666; background: none; cursor: pointer; transition: all 0.2s; }
+.login-toggle__btn--active { background: #fff; color: #333; box-shadow: 0 1px 4px rgba(0,0,0,0.1); }
+
+/* Form */
+.login-form { width: 100%; display: flex; flex-direction: column; gap: 1rem; margin-top: 0.5rem; }
+.login-field { display: flex; flex-direction: column; gap: 0.35rem; }
+.login-label { font-size: 0.9rem; font-weight: 700; color: #333; }
+.login-input { height: 44px; padding: 0 0.875rem; border: 1.5px solid #ccc; border-radius: 0.5rem; font-size: 0.95rem; font-family: inherit; color: #333; transition: border-color 0.15s; width: 100%; box-sizing: border-box; }
+.login-input:focus { outline: none; border-color: #495E57; box-shadow: 0 0 0 3px rgba(73,94,87,0.15); }
+.login-field--error .login-input { border-color: #c0392b; }
+.login-error { font-size: 0.8rem; color: #c0392b; margin: 0; }
+.login-forgot { font-size: 0.82rem; color: #495E57; text-decoration: none; align-self: flex-end; margin-top: -0.5rem; }
+.login-forgot:hover { text-decoration: underline; }
+.login-btn { height: 48px; background: #F4CE14; color: #333; font-size: 1rem; font-weight: 700; font-family: inherit; border: none; border-radius: 1rem; cursor: pointer; transition: background 0.2s; width: 100%; text-decoration: none; display: flex; align-items: center; justify-content: center; margin-top: 0.25rem; }
+.login-btn:hover { background: #e0ba00; }
+.login-footer-note { font-size: 0.85rem; color: #666; margin: 0.25rem 0 0; }
+.login-switch { background: none; border: none; color: #495E57; font-weight: 700; font-size: 0.85rem; cursor: pointer; padding: 0; font-family: inherit; text-decoration: underline; }

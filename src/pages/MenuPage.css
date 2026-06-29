@@ -1,0 +1,36 @@
+.menu-hero { background: #495E57; }
+.menu-hero__inner { max-width: 1100px; margin: 0 auto; padding: 4rem 2rem 3rem; }
+.menu-hero__eyebrow { font-size: 0.85rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: #F4CE14; margin: 0 0 0.4rem; }
+.menu-hero__title { font-family: "Markazi Text", serif; font-size: 5rem; font-weight: 500; color: #F4CE14; line-height: 1; margin: 0 0 0.5rem; }
+.menu-hero__sub { font-size: 1.1rem; color: #EDEFEE; margin: 0; opacity: 0.9; }
+
+.menu-body { background: #EDEFEE; }
+.menu-body__inner { max-width: 1100px; margin: 0 auto; padding: 3rem 2rem 4rem; }
+
+/* Tabs */
+.menu-tabs { display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 2rem; }
+.menu-tab { background: #fff; border: 1.5px solid #ccc; border-radius: 2rem; padding: 0.45rem 1.1rem; font-size: 0.9rem; font-weight: 600; font-family: inherit; color: #555; cursor: pointer; transition: all 0.15s; }
+.menu-tab:hover { border-color: #495E57; color: #495E57; }
+.menu-tab--active { background: #495E57; border-color: #495E57; color: #fff; }
+
+/* Grid */
+.menu-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
+.menu-card { background: #fff; border-radius: 1rem; overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
+.menu-card__emoji { background: #FBDABB; height: 100px; display: flex; align-items: center; justify-content: center; font-size: 3.5rem; }
+.menu-card__body { padding: 1rem 1.1rem; flex: 1; display: flex; flex-direction: column; gap: 0.4rem; }
+.menu-card__top { display: flex; justify-content: space-between; align-items: baseline; gap: 0.5rem; }
+.menu-card__name { font-size: 1rem; font-weight: 700; color: #333; margin: 0; }
+.menu-card__price { font-weight: 700; color: #EE9972; font-size: 0.95rem; white-space: nowrap; }
+.menu-card__desc { font-size: 0.85rem; color: #555; line-height: 1.5; margin: 0; }
+
+/* Order CTA */
+.menu-order-cta { margin-top: 3rem; padding: 2rem; background: #fff; border-radius: 1rem; display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; }
+.menu-order-cta p { flex: 1; font-size: 1.05rem; font-weight: 500; color: #333; margin: 0; }
+.menu-order-btn, .menu-reserve-btn { display: inline-block; font-weight: 700; font-size: 0.95rem; padding: 0.65rem 1.4rem; border-radius: 1rem; text-decoration: none; transition: background 0.2s; white-space: nowrap; }
+.menu-order-btn { background: #F4CE14; color: #333; }
+.menu-order-btn:hover { background: #e0ba00; }
+.menu-reserve-btn { background: #495E57; color: #fff; }
+.menu-reserve-btn:hover { background: #3a4d48; }
+
+@media (max-width: 900px) { .menu-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 600px) { .menu-grid { grid-template-columns: 1fr; } .menu-hero__title { font-size: 3.5rem; } }

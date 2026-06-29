@@ -1,0 +1,71 @@
+.confirmed {
+  background: #EDEFEE;
+  min-height: calc(100vh - 72px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.confirmed__card {
+  background: #fff;
+  border-radius: 1rem;
+  padding: 3rem 2.5rem;
+  text-align: center;
+  max-width: 480px;
+  width: 100%;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.confirmed__icon {
+  font-size: 3.5rem;
+  line-height: 1;
+}
+
+.confirmed__title {
+  font-family: "Markazi Text", Georgia, serif;
+  font-size: 2.5rem;
+  font-weight: 500;
+  color: #495E57;
+  margin: 0;
+}
+
+.confirmed__body {
+  font-size: 1rem;
+  line-height: 1.65;
+  color: #555;
+  margin: 0;
+}
+
+.confirmed__btn {
+  display: inline-block;
+  background: #F4CE14;
+  color: #333;
+  font-weight: 700;
+  font-size: 1rem;
+  padding: 0.75rem 1.75rem;
+  border-radius: 1rem;
+  text-decoration: none;
+  margin-top: 0.5rem;
+  transition: background 0.2s;
+}
+
+.confirmed__btn:hover {
+  background: #e0ba00;
+}
+
+.confirmed__sr-announcement {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0,0,0,0);
+  white-space: nowrap;
+  border: 0;
+}

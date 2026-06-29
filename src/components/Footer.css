@@ -1,0 +1,69 @@
+.footer {
+  background: #495E57;
+  color: #EDEFEE;
+}
+
+.footer__inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 3rem 2rem;
+  display: flex;
+  gap: 4rem;
+  flex-wrap: wrap;
+  align-items: flex-start;
+}
+
+.footer__brand {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.footer__lemon {
+  font-size: 1.8rem;
+}
+
+.footer__name {
+  font-family: "Markazi Text", Georgia, serif;
+  font-size: 1.6rem;
+  font-weight: 500;
+  color: #F4CE14;
+}
+
+.footer__cols {
+  display: flex;
+  gap: 3rem;
+  flex: 1;
+  flex-wrap: wrap;
+}
+
+.footer__col {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  font-style: normal;
+  min-width: 120px;
+}
+
+.footer__col-heading {
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #F4CE14;
+  margin: 0 0 0.4rem;
+}
+
+.footer__col a,
+.footer__col p {
+  font-size: 0.9rem;
+  line-height: 1.8;
+  color: #EDEFEE;
+  text-decoration: none;
+  opacity: 0.85;
+}
+
+.footer__col a:hover {
+  opacity: 1;
+  text-decoration: underline;
+}

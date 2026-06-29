@@ -1,0 +1,101 @@
+.cta {
+  background: #495E57;
+}
+
+.cta__inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 4rem 2rem;
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+}
+
+.cta__text {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.cta__eyebrow {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #EDEFEE;
+  opacity: 0.85;
+  letter-spacing: 0.03em;
+  margin: 0;
+}
+
+.cta__title {
+  font-family: "Markazi Text", Georgia, serif;
+  font-size: 4.5rem;
+  font-weight: 500;
+  color: #F4CE14;
+  line-height: 1;
+  margin: 0;
+}
+
+.cta__subtitle {
+  font-size: 1.15rem;
+  color: #EDEFEE;
+  max-width: 400px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.cta__btn {
+  display: inline-block;
+  background: #F4CE14;
+  color: #333;
+  font-weight: 700;
+  font-size: 1rem;
+  padding: 0.75rem 1.75rem;
+  border-radius: 1rem;
+  text-decoration: none;
+  margin-top: 0.5rem;
+  transition: background 0.2s;
+}
+
+.cta__btn:hover {
+  background: #e0ba00;
+}
+
+.cta__image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.cta__img-placeholder {
+  width: 280px;
+  height: 280px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 6rem;
+}
+
+@media (max-width: 768px) {
+  .cta__inner {
+    flex-direction: column;
+    text-align: center;
+    padding: 3rem 1.5rem;
+  }
+
+  .cta__text {
+    align-items: center;
+  }
+
+  .cta__subtitle {
+    max-width: 100%;
+  }
+
+  .cta__img-placeholder {
+    width: 200px;
+    height: 200px;
+  }
+}
